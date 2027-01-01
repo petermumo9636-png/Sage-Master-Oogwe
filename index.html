@@ -1,50 +1,152 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>The Key of Solomon — Vol. 1 | Sage Master Oogwe</title>
-  <link rel="stylesheet" href="style.css" />
+
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+
   <canvas id="stars"></canvas>
-  <div class="mandala" aria-hidden="true"></div>
+  <div class="mandala"></div>
 
   <main class="container">
-    <div class="badge">Digital Edition &bull; PDF Book</div>
-    <h1>THE KEY OF SOLOMON</h1>
-    <p class="subtitle">Volume 1 &mdash; By Sage Master Oogwe</p>
 
-    <section class="message-box">
-      <p>Am Sage Master Oogwe.</p>
-      <p>I have carried studies about spirituality, the Bible, religion, ancient teachings and religion. I have worked with Bible scholars too.</p>
-      <p>This book I present to you. It will help you understand spiritual life. The answers you are seeking are within you.</p>
-      <p>The Bible is symbolic and you can use it to create your desired reality.</p>
-      <p>If you wish to support my work you can reach me out on TikTok / Telegram / YouTube @ <strong>sage (Master Oogwe)</strong>.</p>
-      <p>Hope the book will be impactful.</p>
-    </section>
-
-    <div class="actions">
-      <a id="downloadBtn" class="btn-download" href="pdfs/book.pdf" download="KEY OF SOLOMON VOL 1.pdf">
-  &#11015; Download PDF Book
-</a>
+    <div class="badge">
+      Digital Edition • PDF Book
     </div>
 
-    <p id="downloadStatus" class="file-status">
-      Linked file: <strong>pdfs/KEY OF SOLOMON VOL 1.pdf</strong>
+    <h1>THE KEY OF SOLOMON</h1>
+
+    <p class="subtitle">
+      Volume 1 — By Sage Master Oogwe
     </p>
 
-    <div class="socials">
-      <div class="social-pill">TikTok: <span>@sage (Master Oogwe)</span></div>
-      <div class="social-pill">Telegram: <span>@sage (Master Oogwe)</span></div>
-      <div class="social-pill">YouTube: <span>@sage (Master Oogwe)</span></div>
+    <section class="message-box">
+
+      <p>Am Sage Master Oogwe.</p>
+
+      <p>
+        I have carried studies about spirituality, the Bible,
+        religion, ancient teachings and religion.
+        I have worked with Bible scholars too.
+      </p>
+
+      <p>
+        This book I present to you. It will help you understand
+        spiritual life. The answers you are seeking are within you.
+      </p>
+
+      <p>
+        The Bible is symbolic and you can use it to create
+        your desired reality.
+      </p>
+
+      <p>
+        If you wish to support my work you can reach me out
+        on TikTok / Telegram / YouTube @
+        <strong>sage (Master Oogwe)</strong>.
+      </p>
+
+      <p>Hope the book will be impactful.</p>
+
+    </section>
+
+    <!-- FREE PDF DOWNLOAD -->
+
+    <div class="actions">
+
+      <a
+        id="downloadBtn"
+        class="btn-download"
+        href="pdfs/KEY%20OF%20SOLOMON%20VOL%201.pdf"
+        download="KEY OF SOLOMON VOL 1.pdf">
+
+        ↓ DOWNLOAD FREE PDF
+
+      </a>
+
     </div>
+
+    <p id="downloadStatus" class="file-status"></p>
+
+
+    <!-- GIFT THE AUTHOR -->
+
+    <section class="gift-section">
+
+      <h2>Support My Work</h2>
+
+      <p>
+        If my work inspires you, you can send a gift
+        of your choice. Your support is appreciated.
+      </p>
+
+      <label for="giftAmount">
+        Choose Your Gift Amount (USD)
+      </label>
+
+      <div class="amount-wrapper">
+
+        <span>$</span>
+
+        <input
+          type="number"
+          id="giftAmount"
+          min="1.00"
+          step="0.01"
+          value="1.00"
+          inputmode="decimal">
+
+      </div>
+
+      <button
+        type="button"
+        id="giftBtn"
+        class="btn-gift">
+
+        ♥ GIFT THE AUTHOR
+
+      </button>
+
+      <p id="giftStatus" class="gift-status" aria-live="polite">
+        Minimum gift: $1.00
+      </p>
+
+    </section>
+
+
+    <!-- SOCIAL MEDIA -->
+
+    <div class="socials">
+
+      <div class="social-pill">
+        TikTok: <span>@sage (Master Oogwe)</span>
+      </div>
+
+      <div class="social-pill">
+        Telegram: <span>@sage (Master Oogwe)</span>
+      </div>
+
+      <div class="social-pill">
+        YouTube: <span>@sage (Master Oogwe)</span>
+      </div>
+
+    </div>
+
   </main>
 
+
   <footer>
-    &copy; 2026 Sage Master Oogwe &bull; All Rights Reserved
+    © 2026 Sage Master Oogwe • All Rights Reserved
   </footer>
 
+
   <script src="script.js"></script>
+
 </body>
 </html>
